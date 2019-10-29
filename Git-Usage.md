@@ -66,3 +66,13 @@ Once we have our local **master** branch in sync with upstream we may want to pu
 julia-dev$ git checkout master
 julia-dev$ git push origin --force-with-lease
 ```
+
+# Recovering from mistakes
+
+It would be impractical to consider here all the possible ways things could go wrong, so we will just mention some key points to keep in mind as well as some git commands that are often useful in these situations.
+
+## Basic principles to avoid losing work
+
+ * Be extremely careful when pushing changes.
+
+   Until changes have been pushed you, even in the worst case, you can always recover the previous state of your repository just by throwing away all your local changes and starting over from scratch.
