@@ -66,6 +66,19 @@ Once we have our local **master** branch in sync with upstream we may want to pu
 julia-dev$ git checkout master
 julia-dev$ git push origin --force-with-lease
 ```
+# Maintaining a local branch other than **master**
+
+We will usually have branches in our local/forked repositories that contain changes that don't (yet) exist in the upstream repository.
+
+For example my repository currently contains a branch called *pager-branch*.  Assuming that our local **master** branch is in synch with upstream the following procedure should be used to update a local branch with the new upstream commits:
+
+```
+julia-dev$ git checkout pager-branch
+julia-dev$ git rebase -i master
+```
+
+Like when we rebased **master**, this will open an editor.  The difference is that instead of a single `noop` line, there will be a sequence of uncommented lines, each of which corresponds to a commit which exists on **pager-branch** but not on **master**.  So basically what this command does is apply all of our local commits on top of all the new commits from **master** that don't yet exist on **pager-branch**.  When we exit the editor git will attempt to apply these commits.  If we are lucky there will be no conflicts and **pager-branch** will still be working but will incorporate all the new upstream changes.  What to do if conflicts do occur is beyond the scope of this doc and usually will require some amount of actual thought. 
+
 
 # Recovering from mistakes
 
