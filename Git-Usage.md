@@ -75,4 +75,6 @@ It would be impractical to consider here all the possible ways things could go w
 
  * Be extremely careful when pushing changes.
 
-   Until changes have been pushed you, even in the worst case, you can always recover the previous state of your repository just by throwing away all your local changes and starting over from scratch.
+   Until changes have been pushed, even in the worst case, you can always recover the previous state of your repository just by throwing away all your local changes and starting over from scratch. **Once changes have been pushed this may no longer be possible.**
+
+ * Be very careful with unchecked in changes  These are the easiest to lose.
