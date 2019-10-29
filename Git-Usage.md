@@ -112,9 +112,11 @@ It would be impractical to consider here all the possible ways things could go w
 
   `git checkout <path to file>`
 
-* Revert staged but uncommitted changes (only reverts staging, the file changes in the working directory remain)
+* Revert staged but uncommitted changes 
 
   `git reset`
+
+  Note: only reverts staging, the file changes in the working directory remain
 
 * Revert current branch to a previous commit
 
