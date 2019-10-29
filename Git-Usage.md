@@ -106,4 +106,4 @@ It would be impractical to consider here all the possible ways things could go w
 
 * Revert a modified file
 
-  'git checkout <path to file>`
+  `git checkout <path to file>`
