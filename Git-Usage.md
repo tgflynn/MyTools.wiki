@@ -112,6 +112,10 @@ It would be impractical to consider here all the possible ways things could go w
 
   `git checkout <path to file>`
 
+* Revert staged but uncommitted changes
+
+  `git reset`
+
 * Revert current branch to a previous commit
 
   `git reset --hard HEAD^` _reverts most recent commit_
