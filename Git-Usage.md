@@ -104,6 +104,15 @@ It would be impractical to consider here all the possible ways things could go w
 
 ## Git commands useful for recovery from undesired states
 
-* Revert a modified file
+* Temporarily save uncommitted changes
+
+  `git stash`
+
+* Revert uncommitted file changes
 
   `git checkout <path to file>`
+
+* Revert current branch to a previous commit
+
+  `git reset --hard HEAD^` _reverts most recent commit_
+  `git reset --hard <commit hash>` _revert to a specific commit_
