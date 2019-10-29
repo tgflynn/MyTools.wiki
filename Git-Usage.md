@@ -79,7 +79,7 @@ It would be impractical to consider here all the possible ways things could go w
 
  * Be very careful with unchecked in changes.  _These are the easiest to lose._
 
- * Be cautious when using git commands the rewrite history (such as `git rebase`).
+ * Be cautious when using git commands that rewrite history (such as `git rebase`).
 
    Most git commands preserve all information that has been checked in.  However this is not the case with commands like `git rebase`.  **If you use `git rebase` and push your changes, information may be lost.**
 
