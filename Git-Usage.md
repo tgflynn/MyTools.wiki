@@ -6,12 +6,12 @@ Generally I keep a local working copy of my fork which I create like this:
 
 This sets up a remote named **origin** which tracks my github repo.
 
-`
+```
 $ cd julia-dev
 $ git remote -v
 origin	git@github.com:JuliaLang/julia.git (fetch)
 origin	git@github.com:JuliaLang/julia.git (push)
-`
+```
 
 # Keeping a local git repository in sync with upstream
 
