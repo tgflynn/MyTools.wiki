@@ -19,7 +19,7 @@ origin	git@github.com:tgflynn/julia.git (push)
 
 # Keeping a local git repository in sync with upstream
 
-I want my local **master** branch to always be in sync with the upstream **master** (or at least reasonably close, I certainly won't be updating it daily.)
+I want my local **master** branch to always be in sync with the upstream **master** (or at least reasonably close, I certainly won't be updating it daily.)  I will never make any of my own changes to the local **master** branch, always making these on separate branches.
 
 To achieve this the first thing we need to do is setup a remote reference to the upstream repository.  
 
@@ -34,3 +34,26 @@ origin	git@github.com:tgflynn/julia.git (push)
 upstream	git@github.com:JuliaLang/julia.git (fetch)
 upstream	git@github.com:JuliaLang/julia.git (push)
 ```
+
+Now suppose that some time has passed and the upstream **master** has received some new commits.  How can we incorporate these into our local **master**.  The obvious solution would be to do:
+
+**(DON'T DO THIS)**
+```
+git checkout master
+git pull
+```
+
+
+The problem with `git pull` is that by default it does a `git merge` and that will introduce a merge commit into the local branch that is not present upstream, so it will not result in the desired state.
+
+## Recommended procedure
+
+Instead we should do the following _(there are other methods that will achieve the same thing but I feel this is the cleanest)_:
+
+```
+julia-dev$ get checkout master
+julia-dev$ git fetch --all --prune
+julia-dev$ git rebase -i upstream/master
+```
+
+If all goes well this last command should open an editor with a single uncommented line at the top: `noop`.  This is what we want.  When we exit the editor all the commits from **upstream/master** should be applied to the local **master** after which the upstream and local **master** branches should be in sync (we can check that the top commit shown by `git log` has the same hash as the top commit in the upstream repository on github.
