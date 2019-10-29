@@ -101,3 +101,9 @@ It would be impractical to consider here all the possible ways things could go w
    Most git commands preserve all information that has been checked in.  However this is not the case with commands like `git rebase`.  **If you use `git rebase` and push your changes, information may be lost.**
 
    Unfortunately this is the most difficult principle to follow because `git rebase` is something we need to use very frequently in order to obtain the repository state we desire.  Hence I can only urge caution.
+
+## Git commands useful for recovery from undesired states
+
+* Revert a modified file
+
+  'git checkout <path to file>`
