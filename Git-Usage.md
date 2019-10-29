@@ -52,7 +52,7 @@ Instead we should do the following _(there are other methods that will achieve t
 
 ```
 julia-dev$ get checkout master
-julia-dev$ git fetch --all --prune
+julia-dev$ git fetch --all --prune # This should pull all updated information from the remotes.
 julia-dev$ git rebase -i upstream/master
 ```
 
