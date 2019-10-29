@@ -117,3 +117,5 @@ It would be impractical to consider here all the possible ways things could go w
   `git reset --hard HEAD^` _reverts most recent commit_
 
   `git reset --hard <commit hash>` _revert to a specific commit_
+
+  Note: The `--hard` option discards any changes in the working directory.  If you don't want that use `--soft` instead.
