@@ -1,6 +1,6 @@
 So my current setup is that I've made a fork of the JuliaLang julia git repository.  This is necessary in order to submit PR's and I also use it to maintain branches that contain some of my work that isn't yet ready to submit back to the upstream project.  
 
-# Initial working wirectory setup
+# Initial working directory setup
 
 Generally I keep a local working copy of my fork which I create like this:
 
