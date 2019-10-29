@@ -115,4 +115,5 @@ It would be impractical to consider here all the possible ways things could go w
 * Revert current branch to a previous commit
 
   `git reset --hard HEAD^` _reverts most recent commit_
+
   `git reset --hard <commit hash>` _revert to a specific commit_
