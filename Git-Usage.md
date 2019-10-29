@@ -6,7 +6,7 @@ Generally I keep a local working copy of my fork which I create like this:
 
 `$ git clone git@github.com:tgflynn/julia.git julia-dev`
 
-This sets up a remote named **origin** which tracks my github repo.
+This sets up a remote name'd **origin** which tracks my github repo.
 
 _Note that I am using the git protocol rather than the https protocol to clone my repository.  With github the git protocol runs over ssh and with proper setup, which is described in github documentation, I can push to my repository without having to enter a password._
 
