@@ -53,7 +53,8 @@ Instead we should do the following _(there are other methods that will achieve t
 ```
 julia-dev$ get checkout master
 
-# Pull in all updated information from the remotes but without changing anything locally.
+# Pull in all updated information from the remotes 
+# but without changing anything locally.
 julia-dev$ git fetch --all --prune
 
 julia-dev$ git rebase -i upstream/master
