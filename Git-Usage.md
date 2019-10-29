@@ -56,4 +56,4 @@ julia-dev$ git fetch --all --prune # This should pull all updated information fr
 julia-dev$ git rebase -i upstream/master
 ```
 
-If all goes well this last command should open an editor with a single uncommented line at the top: `noop`.  This is what we want.  When we exit the editor all the commits from **upstream/master** should be applied to the local **master** after which the upstream and local **master** branches should be in sync (we can check that the top commit shown by `git log` has the same hash as the top commit in the upstream repository on github.
+If all goes well this last command should open an editor with a single uncommented line at the top: `noop`.  This is what we want.  When we exit the editor all the commits from **upstream/master** should be applied to the local **master** after which the upstream and local **master** branches should be in sync (we can check that the top commit shown by `git log` has the same hash as the top commit in the upstream repository on github).
