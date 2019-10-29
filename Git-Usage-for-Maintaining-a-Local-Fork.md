@@ -74,7 +74,7 @@ julia-dev$ git push origin --force-with-lease
 
 We will usually have branches in our local/forked repositories that contain changes that don't (yet) exist in the upstream repository.
 
-For example my repository currently contains a branch called *pager-branch*.  Assuming that our local **master** branch is in synch with upstream the following procedure should be used to update a local branch with the new upstream commits:
+For example my repository currently contains a branch called **pager-branch**.  Assuming that our local **master** branch is in synch with upstream the following procedure should be used to update a local branch with the new upstream commits:
 
 ```
 julia-dev$ git checkout pager-branch
