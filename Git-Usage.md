@@ -35,7 +35,7 @@ upstream	git@github.com:JuliaLang/julia.git (fetch)
 upstream	git@github.com:JuliaLang/julia.git (push)
 ```
 
-Now suppose that some time has passed and the upstream **master** has received some new commits.  How can we incorporate these into our local **master**.  The obvious solution would be to do:
+Now suppose that some time has passed and the upstream **master** has received some new commits.  How can we incorporate these into our local **master** ?  The obvious solution would be to do:
 
 **(DON'T DO THIS)**
 ```
