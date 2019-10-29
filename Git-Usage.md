@@ -77,4 +77,10 @@ It would be impractical to consider here all the possible ways things could go w
 
    Until changes have been pushed, even in the worst case, you can always recover the previous state of your repository just by throwing away all your local changes and starting over from scratch. **Once changes have been pushed this may no longer be possible.**
 
- * Be very careful with unchecked in changes  These are the easiest to lose.
+ * Be very careful with unchecked in changes.  _These are the easiest to lose._
+
+ * Be cautious when using git commands the rewrite history (such as `git rebase`).
+
+   Most git commands preserve all information that has been checked in.  However this is not the case with commands like `git rebase`.  **If you use `git rebase` and push your changes, information may be lost.**
+
+   Unfortunately this is the most difficult principle to follow because `git rebase` is something we need to use very frequently in order to obtain the repository state we desire.  Hence I can only urge caution.
