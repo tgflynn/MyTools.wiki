@@ -57,3 +57,12 @@ julia-dev$ git rebase -i upstream/master
 ```
 
 If all goes well this last command should open an editor with a single uncommented line at the top: `noop`.  This is what we want.  When we exit the editor all the commits from **upstream/master** should be applied to the local **master** after which the upstream and local **master** branches should be in sync (we can check that the top commit shown by `git log` has the same hash as the top commit in the upstream repository on github).
+
+# Pushing to GitHub
+
+Once we have our local **master** branch in sync with upstream we may want to push these changes to our forked GitHub repository.  To do this:
+
+```
+julia-dev$ git checkout master
+julia-dev$ git push origin --force-with-lease
+```
